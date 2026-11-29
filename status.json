@@ -7,9 +7,9 @@
     "lastContact": "2026-11-29",
     "note": "",
     "dsn": {
-      "at": "2026-11-29T00:20Z",
-      "dish": "DSS-43",
-      "station": "Canberra",
+      "at": "2026-11-29T07:52Z",
+      "dish": "DSS-63",
+      "station": "Madrid",
       "rangeKm": 25900000000,
       "rtltS": 173000,
       "signal": "data"
