@@ -1,13 +1,13 @@
 {
-  "checked": "2026-12-03",
+  "checked": "2026-12-04",
   "source": "NASA Deep Space Network, DSN Now feed",
   "V1": {
     "state": "operating",
     "since": null,
-    "lastContact": "2026-12-03",
+    "lastContact": "2026-12-04",
     "note": "",
     "dsn": {
-      "at": "2026-12-03T00:10Z",
+      "at": "2026-12-04T01:23Z",
       "dish": "DSS-43",
       "station": "Canberra",
       "rangeKm": 25900000000,
