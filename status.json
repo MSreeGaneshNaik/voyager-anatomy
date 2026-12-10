@@ -1,13 +1,13 @@
 {
-  "checked": "2026-12-09",
+  "checked": "2026-12-10",
   "source": "NASA Deep Space Network, DSN Now feed",
   "V1": {
     "state": "operating",
     "since": null,
-    "lastContact": "2026-12-08",
+    "lastContact": "2026-12-10",
     "note": "",
     "dsn": {
-      "at": "2026-12-08T10:34Z",
+      "at": "2026-12-10T09:55Z",
       "dish": "DSS-63",
       "station": "Madrid",
       "rangeKm": 25900000000,
