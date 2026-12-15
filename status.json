@@ -4,14 +4,14 @@
   "V1": {
     "state": "operating",
     "since": null,
-    "lastContact": "2026-12-14",
+    "lastContact": "2026-12-15",
     "note": "",
     "dsn": {
-      "at": "2026-12-14T06:40Z",
-      "dish": "DSS-63",
-      "station": "Madrid",
-      "rangeKm": 25900000000,
-      "rtltS": 173000,
+      "at": "2026-12-15T23:42Z",
+      "dish": "DSS-43",
+      "station": "Canberra",
+      "rangeKm": null,
+      "rtltS": null,
       "signal": "data"
     }
   },
