@@ -18,14 +18,14 @@
   "V2": {
     "state": "operating",
     "since": null,
-    "lastContact": "2026-12-11",
+    "lastContact": "2026-12-19",
     "note": "",
     "dsn": {
-      "at": "2026-12-11T19:59Z",
+      "at": "2026-12-19T10:32Z",
       "dish": "DSS-43",
       "station": "Canberra",
-      "rangeKm": 21700000000,
-      "rtltS": 145000,
+      "rangeKm": null,
+      "rtltS": null,
       "signal": "data"
     }
   },
