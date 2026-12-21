@@ -4,10 +4,10 @@
   "V1": {
     "state": "operating",
     "since": null,
-    "lastContact": "2026-12-20",
+    "lastContact": "2026-12-21",
     "note": "",
     "dsn": {
-      "at": "2026-12-20T06:57Z",
+      "at": "2026-12-21T07:01Z",
       "dish": "DSS-63",
       "station": "Madrid",
       "rangeKm": null,
