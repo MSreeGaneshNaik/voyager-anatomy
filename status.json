@@ -4,11 +4,11 @@
   "V1": {
     "state": "operating",
     "since": null,
-    "lastContact": "2026-12-22",
+    "lastContact": "2026-12-23",
     "note": "",
     "dsn": {
-      "at": "2026-12-22T11:20Z",
-      "dish": "DSS-65",
+      "at": "2026-12-23T10:44Z",
+      "dish": "DSS-63",
       "station": "Madrid",
       "rangeKm": null,
       "rtltS": null,
@@ -18,10 +18,10 @@
   "V2": {
     "state": "operating",
     "since": null,
-    "lastContact": "2026-12-22",
+    "lastContact": "2026-12-23",
     "note": "",
     "dsn": {
-      "at": "2026-12-22T11:20Z",
+      "at": "2026-12-23T10:44Z",
       "dish": "DSS-43",
       "station": "Canberra",
       "rangeKm": null,
