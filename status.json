@@ -4,10 +4,10 @@
   "V1": {
     "state": "operating",
     "since": null,
-    "lastContact": "2026-12-25",
+    "lastContact": "2026-12-27",
     "note": "",
     "dsn": {
-      "at": "2026-12-25T22:06Z",
+      "at": "2026-12-27T21:19Z",
       "dish": "DSS-43",
       "station": "Canberra",
       "rangeKm": null,
